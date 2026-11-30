@@ -1,4 +1,7 @@
-# Dreamengine Servers
+# Dreamengine Servers (Deprecated)
+
+> [!NOTE]
+> Deprecated, use a standard openAI/VLLM compatible server with grammar support, some are available at fireworks AI, which also offers embeddings.
 
 These servers are meant for single users, either locally or running on a remote server, they do not have any security by default nevertheless.
     
